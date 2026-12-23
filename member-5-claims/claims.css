@@ -1,0 +1,148 @@
+
+/* CampusFind - Claims Management
+   Member 5 implementation
+*/
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #17365d;
+    color: white;
+    padding: 25px 8%;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+/* Main container */
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* Page introduction */
+.page-intro {
+    margin-bottom: 30px;
+}
+
+.page-intro h2 {
+    color: #17365d;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+/* Form and claims sections */
+.claim-form-section,
+.my-claims-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.claim-form-section h3,
+.my-claims-section h3 {
+    color: #17365d;
+    margin-bottom: 20px;
+}
+
+/* Form elements */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Submit button */
+button {
+    background-color: #17365d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #24558e;
+}
+
+/* Claims table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #eef2f7;
+    color: #17365d;
+}
+
+/* Footer */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .claim-form-section,
+    .my-claims-section {
+        padding: 16px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
