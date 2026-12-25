@@ -11,6 +11,7 @@
     <link href="assets/css/found-items.css" rel="stylesheet">
 </head>
 <body>
+<?php $cf_base = '../'; include __DIR__ . '/../shared-sidebar.php'; ?>
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
         <div class="container-xl">
             <a class="navbar-brand d-flex align-items-center gap-2" href="index.php">

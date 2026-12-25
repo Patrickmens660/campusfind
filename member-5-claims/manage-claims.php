@@ -16,6 +16,7 @@
 </head>
 
 <body>
+<?php $cf_base = '../'; include __DIR__ . '/../shared-sidebar.php'; ?>
 
     <div class="container">
 

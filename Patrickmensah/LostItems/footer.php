@@ -1,4 +1,6 @@
-﻿        </div>
+﻿                </section>
+            </div>
+        </div>
     </main>
 
     <footer class="footer border-top bg-white">

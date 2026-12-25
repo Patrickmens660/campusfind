@@ -310,12 +310,12 @@ function build_query(array $overrides = []): string
                                             <?php endforeach; ?>
                                         </ul>
                                     </div>
-                                    <a href="delete.php?id=<?php echo (int) $item['id']; ?>"
-                                       class="btn btn-sm btn-outline-danger ms-1"
-                                       title="Delete"
-                                       data-confirm="Are you sure you want to delete this report? This action cannot be undone.">
-                                        <i class="bi bi-trash"></i>
-                                    </a>
+                                    <form method="post" action="delete.php" class="d-inline ms-1" data-confirm="Are you sure you want to delete this report? This action cannot be undone.">
+                                        <input type="hidden" name="id" value="<?php echo (int) $item['id']; ?>">
+                                        <button type="submit" class="btn btn-sm btn-outline-danger" title="Delete">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </form>
                                 </td>
                             </tr>
                         <?php endforeach; ?>

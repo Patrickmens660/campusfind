@@ -17,6 +17,7 @@ $pageTitle = "CampusFind | Claims Management";
 </head>
 
 <body>
+<?php $cf_base = '../'; include __DIR__ . '/../shared-sidebar.php'; ?>
 
     <header>
         <h1>CampusFind</h1>

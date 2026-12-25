@@ -173,11 +173,12 @@ $imageExists = !empty($item['image_path']) && file_exists(__DIR__ . '/' . $item[
             </div>
             <div class="card-footer bg-white d-flex justify-content-between align-items-center gap-2 flex-wrap">
                 <small class="text-muted">Use the status buttons to track recovery progress.</small>
-                <a href="delete.php?id=<?php echo (int) $item['id']; ?>"
-                   class="btn btn-outline-danger btn-sm"
-                   data-confirm="Are you sure you want to delete this report? This action cannot be undone.">
-                    <i class="bi bi-trash me-1"></i>Delete report
-                </a>
+                <form method="post" action="delete.php" class="d-inline" data-confirm="Are you sure you want to delete this report? This action cannot be undone.">
+                    <input type="hidden" name="id" value="<?php echo (int) $item['id']; ?>">
+                    <button type="submit" class="btn btn-outline-danger btn-sm">
+                        <i class="bi bi-trash me-1"></i>Delete report
+                    </button>
+                </form>
             </div>
         </div>
     </div>
